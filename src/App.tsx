@@ -11,11 +11,11 @@
 
 //import Calculator from "./Calculator"
 import TodoApp from "./TodoApp"
-//import TodoList from "./TodoList"
+
 export default function App () {
 
   return (
-    <div className="mt-20 flex flex-col item-center justify-center ml-80 gap-3">
+    <div className="mt-20 flex flex-col item-center justify-center ml-120 gap-3">
     {/* <Calculator/> */}
     <TodoApp/>
     </div>

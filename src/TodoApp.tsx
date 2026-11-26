@@ -7,6 +7,7 @@ export default function TodoApp () {
 
     const [tasks,setTasks] = useState <string[]>([])
     const [text,setText] = useState <string> ("")
+    //const [checked , setChecked] = useState<boolean>(false)
     
     function handleInput (event:ChangeEvent<HTMLInputElement>) {
         setText(event.target.value)
@@ -21,6 +22,8 @@ export default function TodoApp () {
     function deleting (index:number) {
             setTasks(tasks.filter((_, taskIndex) => taskIndex !== index))
     }
+
+  
 
 
 
@@ -45,10 +48,13 @@ export default function TodoApp () {
                   {tasks.map((task,index) => (
 
                     <li key={index} className=' flex items-center gap-3 w-full '>
-                        <input type="checkbox" />
+                        <input  type="checkbox" />
                         <span className='flex-1 min-w-0 wrap-break-words'>{task}</span>
-                      
-                        <Trash onClick={() => deleting(index)} className=' shrink-0 w-4 h-4 text-[#FE2500] absolute bg-[#F1F3F4] cursor-pointer  rounded-full   right-98'/>
+                        
+                        <button className='bg-[#c7d0d4] rounded-full p-1  absolute right-125 mb-2'>
+                                <Trash onClick={() => deleting(index)} className=' shrink-0 w-4 h-4 text-[#FE2500] cursor-pointer     '/>
+                        </button>
+                       
                     </li>
                   ))}
                 </ul>
