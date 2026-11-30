@@ -9,15 +9,21 @@
 // import Search from './Search'
 //import { Space } from "lucide-react"
 
+
+
 //import Calculator from "./Calculator"
-import TodoApp from "./TodoApp"
+//import { Practice } from "./Practice"
+// import TodoApp from "./TodoApp"
+import Stopwatch from "./Stopwatch"
 
 export default function App () {
 
   return (
-    <div className="mt-20 flex flex-col item-center justify-center ml-120 gap-3">
+    <div className="mt-20 ml-100">
     {/* <Calculator/> */}
-    <TodoApp/>
+    {/* <TodoApp/> */}
+   <Stopwatch/>
+    
     </div>
   )
 }
