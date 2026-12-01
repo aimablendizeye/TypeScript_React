@@ -16,7 +16,8 @@
 // import TodoApp from "./TodoApp"
 // import Stopwatch from "./Stopwatch"
 
-import DigitalClock from "./DigitalClock"
+// import DigitalClock from "./DigitalClock"
+import ExpenseTracker from "./ExpenseTracker"
 
 export default function App () {
 
@@ -25,7 +26,8 @@ export default function App () {
     {/* <Calculator/> */}
     {/* <TodoApp/> */}
    {/* <Stopwatch/> */}
-   <DigitalClock/>
+   {/* <DigitalClock/> */}
+   <ExpenseTracker/>
   
     
     </div>
