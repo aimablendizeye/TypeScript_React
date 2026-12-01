@@ -14,15 +14,19 @@
 //import Calculator from "./Calculator"
 //import { Practice } from "./Practice"
 // import TodoApp from "./TodoApp"
-import Stopwatch from "./Stopwatch"
+// import Stopwatch from "./Stopwatch"
+
+import DigitalClock from "./DigitalClock"
 
 export default function App () {
 
   return (
-    <div className="mt-20 ml-100">
+    <div className="flex flex-col gap-2 items-center justify-center min-h-screen">
     {/* <Calculator/> */}
     {/* <TodoApp/> */}
-   <Stopwatch/>
+   {/* <Stopwatch/> */}
+   <DigitalClock/>
+  
     
     </div>
   )
