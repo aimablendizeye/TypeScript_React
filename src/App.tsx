@@ -16,8 +16,10 @@
 // import TodoApp from "./TodoApp"
 // import Stopwatch from "./Stopwatch"
 
-// import DigitalClock from "./DigitalClock"
-import ExpenseTracker from "./ExpenseTracker"
+//  import DigitalClock from "./DigitalClock"
+// import ExpenseTracker from "./ExpenseTracker"
+import MemeHead from "./MemeHead"
+import MemeMain from "./MemeMain"
 
 export default function App () {
 
@@ -27,8 +29,10 @@ export default function App () {
     {/* <TodoApp/> */}
    {/* <Stopwatch/> */}
    {/* <DigitalClock/> */}
-   <ExpenseTracker/>
-  
+   {/* <ExpenseTracker/>
+   */}
+   <MemeHead/>
+   <MemeMain/>
     
     </div>
   )
