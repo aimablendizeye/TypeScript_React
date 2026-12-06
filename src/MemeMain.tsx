@@ -1,7 +1,8 @@
 
 
-import memeImage from './assets/memeImage.png'
-import {useState} from 'react'
+//import memeImage from './assets/memeImage.png'
+import {useState, type ChangeEvent} from 'react'
+
 
 type Meme = {
     topText : string,
@@ -10,20 +11,42 @@ type Meme = {
 }
 export default function MemeMain() {
 const [text,setText] = useState<Meme>(
-                                      {topText :"Get a new meme image", 
-                                       bottomText :"Walk Mordor",
+                                      {topText :"", 
+                                       bottomText :"",
                                        imageUrl : "http://i.imgflip.com/1bij.jpg" 
                                        })
-    return (
+
+    function handleChange1 (e :ChangeEvent<HTMLInputElement>)  {
+        const name = e.target.value;
+        setText (t => ( {...t, topText :name}))
+    }  
+    
+    function handleChange2 (e:ChangeEvent <HTMLInputElement>) {
+
+        setText (t=> ({...t,bottomText:e.target.value}))
+    }
+     return (
         <div className='flex flex-col gap-3 '>
             <div className='flex gap-20 pl-10'>
 
                   <label className='flex flex-col gap-2 text-lg'>Top text 
-                    <input type="text" placeholder="One doesn't simply" className='border-2 border-gray-500 w-fit p-2 rounded'/>
+
+                    <input type="text"
+                     placeholder="One doesn't simply" 
+                     value={text.topText} 
+                     onChange={handleChange1} 
+                     className='border-2 border-gray-500 w-fit p-2 rounded'/>
                   </label> 
 
                  <label className='flex flex-col gap-2 text-lg'>Bottom  text
-                    <input type="text" placeholder="Walk Mordor" className='border-2 border-gray-500 w-fit p-2 rounded'/>
+
+                    <input
+                     type="text"
+                      placeholder="Walk Mordor" 
+                      value={text.bottomText} 
+                      onChange={handleChange2} 
+                      className='border-2 border-gray-500 w-fit p-2 rounded'/>
+
                 </label> 
 
 
