@@ -16,15 +16,15 @@ const [text,setText] = useState<Meme>(
                                        imageUrl : "http://i.imgflip.com/1bij.jpg" 
                                        })
 
-    function handleChange1 (e :ChangeEvent<HTMLInputElement>)  {
-        const name = e.target.value;
-        setText (t => ( {...t, topText :name}))
+    function handleChange (e :ChangeEvent<HTMLInputElement>)  {
+        const {value,name} = e.currentTarget;
+        setText (t => ( {
+                   ...t, 
+                   [name] :value}))
     }  
     
-    function handleChange2 (e:ChangeEvent <HTMLInputElement>) {
-
-        setText (t=> ({...t,bottomText:e.target.value}))
-    }
+    
+    
      return (
         <div className='flex flex-col gap-3 '>
             <div className='flex gap-20 pl-10'>
@@ -33,8 +33,9 @@ const [text,setText] = useState<Meme>(
 
                     <input type="text"
                      placeholder="One doesn't simply" 
+                      name = 'topText'
                      value={text.topText} 
-                     onChange={handleChange1} 
+                     onChange={handleChange} 
                      className='border-2 border-gray-500 w-fit p-2 rounded'/>
                   </label> 
 
@@ -43,8 +44,9 @@ const [text,setText] = useState<Meme>(
                     <input
                      type="text"
                       placeholder="Walk Mordor" 
+                      name = 'bottomText'
                       value={text.bottomText} 
-                      onChange={handleChange2} 
+                      onChange={handleChange} 
                       className='border-2 border-gray-500 w-fit p-2 rounded'/>
 
                 </label> 
@@ -57,10 +59,10 @@ const [text,setText] = useState<Meme>(
             <p className='font-bold text-2xl pl-6'>Get a new meme image</p>
         </div>
 
-            <div className='relative '>
+            <div className='relative overflow-hidden'>
                   <p className='absolute top-3 left-31 text-white font-bold text-4xl'>{text.topText}</p>
-                  <img src={text.imageUrl} alt=""/>
-            <p className='absolute bottom-3 left-33 text-white font-bold text-4xl'>{text.bottomText}</p>
+                  <img src={text.imageUrl} alt="" className='rounded block w-fit'/>
+            <p className='absolute bottom-3 left-10 right-10 line-clamp-3 text-white font-bold text-4xl'>{text.bottomText}</p>
 
             </div>
           

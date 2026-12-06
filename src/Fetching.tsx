@@ -43,15 +43,15 @@ useEffect (() => {
 
 },[]);
 
-if (loading)  {
-  return  <p>Loading</p>
+   if (loading)  {
+  return  <p>Loading...</p>
 }
 
-if (error) {
+   if (error) {
   return <p>{error}</p>
 }
 
- return (
+   return (
       <div>
         <p className='font-bold text-2xl ml-10'>Users list</p>
 
