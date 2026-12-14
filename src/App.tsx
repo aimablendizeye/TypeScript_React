@@ -1,15 +1,26 @@
 
 
 
-import MemeHead from "./MemeHead"
-import MemeMain from "./MemeMain"
+import {Routes , Route} from 'react-router'
+import Home from './pages/Home'
+import About from './pages/About'
+import Navbar from './components/Navbar'
+import Vans from './pages/vans'
 
 export default function App () {
 
   return (
-   <div className="flex flex-col gap-2 items-center justify-center min-h-screen">
-   <MemeHead/>
-   <MemeMain/>
+   <div>
+    <Navbar/>
+
+    <Routes>
+      <Route path='/' element = {< Home />}/>
+      <Route path='About' element = {<About/>}/>
+      <Route path='Vans' element = {<Vans/>}/>
+
+      
+    </Routes>
+  
     
     </div>
     
