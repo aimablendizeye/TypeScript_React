@@ -5,7 +5,7 @@ import {Routes , Route} from 'react-router'
 import Home from './pages/Home'
 import About from './pages/About'
 import Navbar from './components/Navbar'
-import Vans from './pages/vans'
+import Vans from './pages/Vans'
 
 export default function App () {
 
