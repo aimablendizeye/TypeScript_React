@@ -1,7 +1,7 @@
 
 
 import { useState, useEffect } from "react"
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 
 interface vanInf {
     id: string;
