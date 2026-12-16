@@ -6,7 +6,7 @@ export default function Layout () {
     return(
         <div>
             <Navbar/>
-            <p>Layout page goes here</p>
+            {/* <p>Layout page goes here</p> */}
             <Outlet/>
         </div>
 

@@ -6,10 +6,11 @@ import Home from './pages/Home'
 import About from './pages/About'
 import Vans from './pages/Vans'
 import VanDetails from './pages/VanDetail'
-import  Layout  from './components/Layout'
-import DashBoard from './components/host/Dashboard'
+import Layout  from './components/Layout'
+import Dashboard from './components/host/Dashboard'
 import Income from './components/host/Income'
 import Review from './components/host/Review'
+import HostLayout from './components/host/HostLayout'
 
 export default function App () {
 
@@ -21,14 +22,18 @@ export default function App () {
 
      <Route element={<Layout />}>
       <Route path='/' element = {< Home />}/>
-      <Route path='/About' element = {<About/>}/>
-      <Route path='/Vans' element = {<Vans/>}/>
-      <Route path='/Vans/:id' element = {<VanDetails/>}/>  
-      <Route path='/Host' element = {<DashBoard/>}/>  
-      <Route path='/Host/Income' element = {<Income/>}/>  
-      <Route path='/Host/Review' element = {<Review/>}/>  
+      <Route path='About' element = {<About/>}/>
+      <Route path='Vans' element = {<Vans/>}/>
+      <Route path='Vans/:id' element = {<VanDetails/>}/> 
 
-
+     
+      <Route path='Host' element = {<HostLayout/>}>
+        <Route path='Host' element = {<Dashboard/>}/>  
+        <Route path='Income' element = {<Income/>}/>  
+        <Route path='Review' element = {<Review/>}/> 
+      </Route> 
+      
+      
      </Route>
       
     </Routes>
