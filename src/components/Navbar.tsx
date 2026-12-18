@@ -1,13 +1,32 @@
- import { Link } from "react-router-dom";
+ import { NavLink } from "react-router-dom";
 
 export default function Navbar () {
   
     return (
-        <nav className="flex justify-between items-center gap-10 bg-[#FEF6EA]  mt-10 pl-20 w-full">
-            <Link to="/" className="font-bold text-5xl">#Vanlife</Link>
-            <Link to="Host" className="text-3xl  ">Host</Link>
-            <Link to="About" className="text-3xl  ">About</Link>
-            <Link to="Vans" className="text-3xl pr-20">Vans</Link>
+        <nav className="flex justify-between items-center gap-10  mt-10 pl-20 w-full">
+            <NavLink 
+            to="/" 
+            className= {({isActive}) => isActive? "" : ""}           
+            >#Vanlife
+            </NavLink>
+
+            <NavLink 
+            to="Host"
+             className= {({isActive}) => isActive? "bg-blue-600 text-white px-4 py-2 rounded-lg" : "text-gray-600 hover:bg-gray-100 px-4 py-2 rounded-lg"}
+            >Host
+            </NavLink>
+
+            <NavLink
+             to="About" 
+              className= {({isActive}) => isActive? "bg-blue-600 text-white px-4 py-2 rounded-lg" : "text-gray-600 hover:bg-gray-100 px-4 py-2 rounded-lg"}   
+             >About
+             </NavLink>
+
+            <NavLink 
+            to="Vans"  
+            className= {({isActive}) => isActive? "bg-blue-600 text-white px-4 py-2 rounded-lg" : "text-gray-600 hover:bg-gray-100 px-4 py-2 rounded-lg"}   
+            >Vans
+            </NavLink>
         </nav>
     )
 
